@@ -1,0 +1,27 @@
+name: Не устанавливается или не работает
+description: Установщик пишет ошибку, русского текста нет, игра вылетает
+title: "[Установка] "
+labels: ["установка"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что происходит?
+      description: Лучше всего - скриншот окна установщика или точный текст сообщения.
+    validations:
+      required: true
+  - type: input
+    id: port
+    attributes:
+      label: Версия порта
+      placeholder: "0.4.4-beta"
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Проверьте перед отправкой
+      options:
+        - label: Субтитры включены (НАСТРОЙКИ - ЗВУК И ВИДЕО - СУБТИТРЫ - ВКЛ)
+        - label: Архив распакован целиком, игра и Launcher были закрыты
+        - label: Язык игры в Launcher - English

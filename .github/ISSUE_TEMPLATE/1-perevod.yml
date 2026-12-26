@@ -1,0 +1,19 @@
+name: Ошибка в переводе
+description: Опечатка, странная фраза, реплика не к месту, текст не помещается
+title: "[Перевод] "
+labels: ["перевод"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что не так?
+      description: Как написано сейчас и, если знаете, как лучше. Скриншот можно перетащить прямо сюда.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Где это в игре?
+      placeholder: "Например: Манчестер, второй уровень, после ролика с конвоем"
+    validations:
+      required: true
